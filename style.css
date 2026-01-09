@@ -284,3 +284,44 @@ footer {
   font-size: 0.9rem;
   letter-spacing: 0.05em;
 }
+/* 詳細ページ用のスタイル */
+.detail-main {
+  max-width: 100;
+  margin: 0 auto;
+  padding: 120px 5%;
+}
+
+.detail-content {
+  display: flex;
+  gap: 40px;
+  background: #fff;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.detail-img {
+  width: 50%;
+  object-fit: contain;
+}
+
+.detail-text {
+  flex: 1;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 30px;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* スマホ対応 */
+@media screen and (max-width: 768px) {
+  .detail-content {
+    flex-direction: column;
+  }
+  .detail-img {
+    width: 100%;
+  }
+}
